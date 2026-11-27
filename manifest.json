@@ -1,0 +1,24 @@
+{
+  "name": "OAS — Online Attendance System",
+  "short_name": "OAS Absensi",
+  "description": "Absensi siswa digital: QR, kartu RFID NFC, dan pengenalan wajah dengan rekap otomatis.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#EFEDFB",
+  "theme_color": "#6C5FC7",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Scan Absensi", "short_name": "Scan", "url": "./index.html#/scan", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Dashboard", "short_name": "Dashboard", "url": "./index.html#/dashboard", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
